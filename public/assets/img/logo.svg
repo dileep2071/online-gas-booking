@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">GasConnect flame and cylinder logo</title>
+  <rect width="64" height="64" rx="18" fill="#0f766e"/>
+  <path d="M32 10c3 9-7 11-7 20 0 4 3 7 7 7s7-3 7-7c0-3-1-5-3-8 8 4 13 11 13 19 0 9-7 15-17 15S15 50 15 41c0-13 10-20 17-31z" fill="#fbbf24"/>
+  <path d="M32 34c5 5 7 8 7 12a7 7 0 1 1-14 0c0-4 3-8 7-12z" fill="#fff7ed"/>
+</svg>
